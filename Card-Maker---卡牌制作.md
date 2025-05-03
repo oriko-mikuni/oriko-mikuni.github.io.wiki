@@ -1,9 +1,13 @@
-# Card Maker
+# Card Maker / 卡牌制作
 
-## put icons in your card text
-you can put icons in your effect text, development cost text, and scoring text.
+## put icons in your card text / 将图标放入卡牌文本
+You can put icons in your effect text, development cost text, and scoring text. / 你可以往效果文本、发展费用文本和计分文本中添加图标。
 
-### Currently supported Icon
+To do this, copy the corresponding code to the text. / 只需要复制对应的代码到目标文本。
+
+For example, copy `{population}` to the text where you want to insert <img src="https://github.com/oriko-mikuni/oriko-mikuni.github.io/raw/main/public/resource/population.svg" height="16"> icon. / 例如，你可以复制`{population}`到你想要插入<img src="https://github.com/oriko-mikuni/oriko-mikuni.github.io/raw/main/public/resource/population.svg" height="16">图标的文本。
+
+### Currently supported Icon / 当前支持的图标
 
 `{pinned}`<img src="https://github.com/oriko-mikuni/oriko-mikuni.github.io/raw/main/public/header_icon/pinned.png" height="16">
 
